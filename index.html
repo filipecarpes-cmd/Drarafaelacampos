@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dra. Rafaela Campos | Dermatologia de Excelência</title>
+
+    <!-- Tailwind CSS via CDN (for static prototype) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                400: '#D4AF37',
+                500: '#C9A227',
+                600: '#B58E1A'
+              },
+              beige: {
+                50: '#FAF8F6',
+                100: '#F5EFE9'
+              },
+              graphite: {
+                600: '#4B5563',
+                700: '#374151',
+                800: '#1F2937'
+              }
+            },
+            fontFamily: {
+              serif: ["Cormorant Garamond", "ui-serif", "Georgia", "serif"],
+              sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica", "Arial", "Noto Sans", "sans-serif"]
+            },
+            boxShadow: {
+              soft: '0 10px 30px rgba(0,0,0,0.06)'
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: 0, transform: 'translateY(16px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' }
+              }
+            },
+            animation: {
+              fadeInUp: 'fadeInUp 800ms ease-out forwards'
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Meta SEO -->
+    <meta name="description" content="Dermatologia e estética com protocolos exclusivos. Resultados sutis e sofisticados com a Dra. Rafaela Campos.">
+    <meta name="theme-color" content="#FFFFFF">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dra. Rafaela Campos | Dermatologia de Excelência" />
+    <meta property="og:description" content="Dermatologia e estética com protocolos exclusivos. Resultados sutis e sofisticados." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/hero.jpg" />
+    <meta property="og:url" content="https://example.com" />
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "Clínica de Dermatologia - Dra. Rafaela Campos",
+        "description": "Dermatologia e estética avançada com protocolos exclusivos e resultados naturais.",
+        "url": "https://example.com",
+        "image": "https://example.com/hero.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Exemplo, 123",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "00000-000",
+          "addressCountry": "BR"
+        },
+        "telephone": "+55 11 90000-0000",
+        "medicalSpecialty": "Dermatology"
+      }
+    </script>
+
+    <style>
+      /* Gold button subtle hover */
+      .btn-gold { @apply inline-flex items-center justify-center rounded-full bg-gold-500 text-white px-6 py-3 text-sm font-medium tracking-wide shadow-soft transition-all hover:bg-gold-400 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2; }
+      .section { @apply py-16 md:py-24; }
+      .container { @apply max-w-7xl mx-auto px-6; }
+    </style>
+  </head>
+
+  <body class="bg-beige-50 text-graphite-700 font-sans antialiased">
+    <!-- Header / Nav -->
+    <header class="bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/70 sticky top-0 z-40 border-b border-gray-100">
+      <div class="container flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-3">
+          <div class="h-8 w-8 rounded-full bg-gold-500"></div>
+          <span class="font-serif text-xl tracking-wide text-graphite-800">Dra. Rafaela Campos</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#sobre" class="hover:text-graphite-800 transition">Sobre</a>
+          <a href="#protocolos" class="hover:text-graphite-800 transition">Protocolos</a>
+          <a href="#depoimentos" class="hover:text-graphite-800 transition">Depoimentos</a>
+          <a href="#contato" class="hover:text-graphite-800 transition">Contato</a>
+          <a href="#agendar" class="btn-gold">Agendar avaliação</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="relative overflow-hidden bg-white">
+      <div class="container grid md:grid-cols-2 gap-12 items-center section">
+        <div class="space-y-6 animate-fadeInUp">
+          <h1 class="font-serif text-4xl md:text-5xl text-graphite-800 leading-tight">
+            Sua pele, no seu melhor momento.
+          </h1>
+          <p class="text-lg text-graphite-600 max-w-xl">
+            Dermatologia e estética com protocolos exclusivos da <strong>Dra. Rafaela Campos</strong>. Resultados sutis e sofisticados que respeitam sua singularidade.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#agendar" class="btn-gold">Agende sua avaliação personalizada</a>
+            <a href="#protocolos" class="inline-flex items-center justify-center rounded-full border border-gray-200 bg-white px-6 py-3 text-sm font-medium tracking-wide text-graphite-700 hover:shadow-soft transition">
+              Conheça os protocolos
+            </a>
+          </div>
+          <div class="flex items-center gap-6 pt-4">
+            <div class="flex -space-x-2">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=96&auto=format&fit=crop" alt="Paciente" class="h-10 w-10 rounded-full ring-2 ring-white object-cover"/>
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=96&auto=format&fit=crop" alt="Paciente" class="h-10 w-10 rounded-full ring-2 ring-white object-cover"/>
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=96&auto=format&fit=crop" alt="Paciente" class="h-10 w-10 rounded-full ring-2 ring-white object-cover"/>
+            </div>
+            <p class="text-sm text-graphite-600">Atendimento humanizado, experiências reais e confiança construída no cuidado diário.</p>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-soft">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop" alt="Dra. Rafaela em clínica boutique" class="h-full w-full object-cover"/>
+          </div>
+          <div class="absolute -bottom-6 -left-6 hidden md:block">
+            <div class="bg-white/80 backdrop-blur rounded-xl px-6 py-4 shadow-soft border border-gray-100">
+              <p class="text-sm text-graphite-600">CRM 000000 • RQE 00000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a Doutora -->
+    <section id="sobre" class="section bg-beige-100">
+      <div class="container grid md:grid-cols-2 gap-12 items-start">
+        <div class="space-y-4">
+          <h2 class="font-serif text-3xl md:text-4xl text-graphite-800">Sobre a Doutora</h2>
+          <p class="text-graphite-600 leading-relaxed">
+            Especialista em melasma, harmonização e tecnologias médicas não invasivas. A filosofia da Dra. Rafaela une técnica, ciência e sensibilidade estética para resultados naturais e elegantes.
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-3 text-graphite-700">
+            <li class="flex items-start gap-3"><span class="h-2 w-2 rounded-full bg-gold-500 mt-2"></span> Residência em Dermatologia</li>
+            <li class="flex items-start gap-3"><span class="h-2 w-2 rounded-full bg-gold-500 mt-2"></span> Membro da SBD</li>
+            <li class="flex items-start gap-3"><span class="h-2 w-2 rounded-full bg-gold-500 mt-2"></span> Atualização contínua em tecnologias</li>
+            <li class="flex items-start gap-3"><span class="h-2 w-2 rounded-full bg-gold-500 mt-2"></span> Abordagem centrada no paciente</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-soft border border-gray-100">
+          <h3 class="font-serif text-2xl text-graphite-800 mb-4">Beleza real, técnica e natural.</h3>
+          <p class="text-graphite-600 leading-relaxed">
+            Protocolos personalizados que respeitam a singularidade de cada paciente. Cada etapa é planejada para valorizar sua essência, com foco em rejuvenescimento, autocuidado e bem-estar.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Protocolos Exclusivos -->
+    <section id="protocolos" class="section bg-white">
+      <div class="container">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-serif text-3xl md:text-4xl text-graphite-800">Protocolos exclusivos</h2>
+          <p class="text-graphite-600 mt-3">Tecnologias médicas e técnicas de alta performance, com segurança e naturalidade.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card -->
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">TB</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Toxina Botulínica</h3>
+            <p class="mt-2 text-sm text-graphite-600">Suavização de linhas de expressão com naturalidade e precisão técnica.</p>
+          </div>
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">UF</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Ultrassom Microfocado (Ultraformer)</h3>
+            <p class="mt-2 text-sm text-graphite-600">Foco em flacidez e contorno facial, estimulando colágeno em profundidade.</p>
+          </div>
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">LV</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Laser Laveen</h3>
+            <p class="mt-2 text-sm text-graphite-600">Tecnologia de ponta para melasma, textura e uniformização da pele.</p>
+          </div>
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">BC</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Bioestimuladores de colágeno</h3>
+            <p class="mt-2 text-sm text-graphite-600">Estimulação gradual para firmeza e qualidade da pele, com resultados progressivos.</p>
+          </div>
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">CP</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Tratamentos capilares</h3>
+            <p class="mt-2 text-sm text-graphite-600">Abordagem completa para fortalecimento, densidade e saúde do couro cabeludo.</p>
+          </div>
+          <div class="group bg-beige-100 border border-gray-100 rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
+            <div class="h-12 w-12 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 font-semibold">PE</div>
+            <h3 class="mt-4 font-medium text-graphite-800">Peelings e clareadores</h3>
+            <p class="mt-2 text-sm text-graphite-600">Protocolos para luminosidade e uniformização de tom, sem exageros.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="section bg-beige-100">
+      <div class="container">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-serif text-3xl md:text-4xl text-graphite-800">Depoimentos</h2>
+          <p class="text-graphite-600 mt-3">Transformações reais, confiança e cuidado em cada detalhe.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <figure class="bg-white rounded-2xl p-6 shadow-soft border border-gray-100">
+            <blockquote class="text-graphite-700">“A atenção e o olhar técnico fizeram toda a diferença. Me sinto renovada.”</blockquote>
+            <figcaption class="mt-4 flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=96&auto=format&fit=crop" alt="Paciente"/>
+              <div>
+                <div class="text-sm font-medium text-graphite-800">Marina, 38</div>
+                <div class="text-xs text-graphite-600">São Paulo - SP</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="bg-white rounded-2xl p-6 shadow-soft border border-gray-100">
+            <blockquote class="text-graphite-700">“Resultados sutis e sofisticados. A naturalidade é o maior elogio que recebo.”</blockquote>
+            <figcaption class="mt-4 flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1541959833504-6b25b8c34a0f?q=80&w=96&auto=format&fit=crop" alt="Paciente"/>
+              <div>
+                <div class="text-sm font-medium text-graphite-800">Renata, 44</div>
+                <div class="text-xs text-graphite-600">Campinas - SP</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="bg-white rounded-2xl p-6 shadow-soft border border-gray-100">
+            <blockquote class="text-graphite-700">“Equipe acolhedora e estrutura impecável. Experiência premium em cada visita.”</blockquote>
+            <figcaption class="mt-4 flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1541216970279-affbfdd55aa1?q=80&w=96&auto=format&fit=crop" alt="Paciente"/>
+              <div>
+                <div class="text-sm font-medium text-graphite-800">Bianca, 41</div>
+                <div class="text-xs text-graphite-600">São José dos Campos - SP</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA + Formulário -->
+    <section id="agendar" class="section bg-white">
+      <div class="container grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="font-serif text-3xl md:text-4xl text-graphite-800">Agende sua avaliação exclusiva</h2>
+          <p class="mt-3 text-graphite-600">Atendimentos com vagas limitadas por agenda médica. Preencha seus dados e nossa equipe entrará em contato.</p>
+          <div class="mt-8 bg-beige-100 border border-gray-100 rounded-2xl p-6">
+            <form id="lead-form" class="grid gap-4">
+              <div>
+                <label class="block text-sm text-graphite-600 mb-1">Nome completo</label>
+                <input type="text" name="name" required class="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-graphite-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="Seu nome" />
+              </div>
+              <div>
+                <label class="block text-sm text-graphite-600 mb-1">Telefone</label>
+                <input type="tel" name="phone" required class="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-graphite-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="(11) 90000-0000" />
+              </div>
+              <div>
+                <label class="block text-sm text-graphite-600 mb-1">Cidade</label>
+                <input type="text" name="city" class="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-graphite-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="Sua cidade" />
+              </div>
+              <!-- Placeholder RD Station hidden fields example -->
+              <input type="hidden" name="utm_source" value="cursor_landing" />
+              <button type="submit" class="btn-gold mt-2">Enviar</button>
+              <p id="form-feedback" class="hidden text-sm text-graphite-600">Obrigado! Sua solicitação foi enviada. Nossa equipe retornará em breve.</p>
+            </form>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-soft overflow-hidden">
+          <iframe class="w-full h-[360px] md:h-[480px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.792951224489!2d-46.65657182375615!3d-23.5755409620616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8d1c9b8ad%3A0x2e8b1b060a39e419!2sAv.%20Paulista%2C%201234%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1680000000000!"></iframe>
+          <div class="p-6">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="font-medium text-graphite-800">Endereço</div>
+                <div class="text-sm text-graphite-600">Av. Exemplo, 123 - São Paulo, SP</div>
+              </div>
+              <a href="https://wa.me/5511900000000" target="_blank" rel="noopener" class="btn-gold">Falar no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="bg-graphite-800 text-white pt-16 pb-8">
+      <div class="container grid md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3">
+            <div class="h-8 w-8 rounded-full bg-gold-500"></div>
+            <span class="font-serif text-xl tracking-wide">Dra. Rafaela Campos</span>
+          </div>
+          <p class="mt-4 text-sm text-gray-300 max-w-md">
+            Dermatologia de excelência, estética com propósito. Resultados sutis e sofisticados.
+          </p>
+        </div>
+        <div>
+          <div class="font-medium">Contato</div>
+          <ul class="mt-3 space-y-2 text-sm text-gray-300">
+            <li>Tel: (11) 90000-0000</li>
+            <li>E-mail: contato@exemplo.com</li>
+            <li>CRM 000000 • RQE 00000</li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-medium">Redes</div>
+          <div class="mt-3 flex gap-3">
+            <a href="#" class="h-9 w-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">IG</a>
+            <a href="#" class="h-9 w-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">FB</a>
+            <a href="#" class="h-9 w-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="container mt-12 border-t border-white/10 pt-6 text-xs text-gray-400">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-2">
+          <span>© <span id="year"></span> Clínica da Dra. Rafaela Campos. Todos os direitos reservados.</span>
+          <span>Política de Privacidade • Termos</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Chat Button -->
+    <a href="https://wa.me/5511900000000" target="_blank" rel="noopener" aria-label="Agendar via WhatsApp"
+       class="fixed bottom-6 right-6 inline-flex items-center gap-2 rounded-full bg-green-500 text-white px-4 py-3 shadow-lg hover:bg-green-600 transition opacity-0"
+       id="whatsapp-button">
+      <span class="hidden sm:inline">Agendar</span>
+      <!-- Simple WhatsApp Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+        <path d="M20.52 3.48A11.91 11.91 0 0 0 12.06 0C5.46 0 .12 5.34.12 11.94c0 2.1.54 4.14 1.56 5.94L0 24l6.3-1.62c1.74.96 3.72 1.47 5.76 1.47h.01c6.6 0 11.94-5.34 11.94-11.94 0-3.18-1.26-6.18-3.48-8.43ZM12.07 22.2h-.01c-1.8 0-3.54-.48-5.07-1.38l-.36-.21-3.75.96 1-3.66-.24-.39a10.34 10.34 0 0 1-1.56-5.58c0-5.7 4.65-10.35 10.35-10.35 2.76 0 5.36 1.08 7.32 3.06a10.26 10.26 0 0 1 3.03 7.29c0 5.7-4.65 10.35-10.35 10.35Zm5.97-7.74c-.33-.17-1.95-.96-2.25-1.08-.3-.12-.51-.17-.72.17-.21.33-.84 1.08-1.03 1.29-.19.21-.38.25-.71.08-.33-.17-1.38-.51-2.64-1.62-.97-.87-1.62-1.95-1.81-2.28-.19-.33-.02-.51.15-.69.15-.15.33-.38.5-.58.17-.2.22-.34.33-.57.11-.23.06-.43-.03-.6-.09-.17-.72-1.74-.99-2.38-.26-.63-.53-.55-.72-.56l-.61-.01c-.2 0-.52.07-.79.38s-1.04 1.02-1.04 2.49 1.07 2.89 1.22 3.09c.15.2 2.11 3.22 5.11 4.51.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.95-.8 2.23-1.57.28-.78.28-1.44.2-1.57-.08-.13-.3-.2-.62-.37Z"/>
+      </svg>
+    </a>
+
+    <!-- Client-side micro-interactions -->
+    <script>
+      // Smooth fade-in for WhatsApp button
+      window.addEventListener('load', () => {
+        const btn = document.getElementById('whatsapp-button');
+        if (btn) {
+          btn.classList.remove('opacity-0');
+          btn.classList.add('animate-fadeInUp');
+        }
+        // Dynamic year
+        const yearSpan = document.getElementById('year');
+        if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+      });
+
+      // Simple form handler (placeholder for RD Station integration)
+      const form = document.getElementById('lead-form');
+      const feedback = document.getElementById('form-feedback');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          // Replace with real integration (RD Station, API, etc.)
+          setTimeout(() => {
+            if (feedback) {
+              feedback.classList.remove('hidden');
+            }
+            form.reset();
+          }, 400);
+        });
+      }
+    </script>
+  </body>
+</html>
